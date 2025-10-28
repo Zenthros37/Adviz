@@ -1,0 +1,16 @@
+# Render deployment configuration
+# This file is used by Render for automatic deployments
+
+# Build Command
+npm run build
+
+# Start Command
+npm start
+
+# Environment Variables (set these in Render dashboard)
+# MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/adviz
+# JWT_SECRET=your-super-secret-jwt-key-here
+# JWT_EXPIRE=7d
+# NODE_ENV=production
+# CLIENT_URL=https://your-frontend-url.vercel.app
+
